@@ -1,7 +1,5 @@
 # Audit Service
 
-![version](https://img.shields.io/github/release/uc-cdis/audit-service.svg) [![Apache license](http://img.shields.io/badge/license-Apache-blue.svg?style=flat)](LICENSE) [![Coverage Status](https://coveralls.io/repos/github/uc-cdis/audit-service/badge.svg?branch=master)](https://coveralls.io/github/uc-cdis/audit-service?branch=master)
-
 The Audit Service exposes an API to create and query audit logs. It allows us to answer questions such as:
 - How many times did `userA` download `file1` this month?
 - When did `userA` download `file1`?
